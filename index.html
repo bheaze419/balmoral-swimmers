@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join Balmoral Swimmers - a welcoming ocean swimming community for all skill levels. Regular swims at Balmoral Beach every Wednesday and Saturday.">
+    <title>Balmoral Swimmers - Ocean Swimming Community</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Skip link for keyboard users -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+<header class="app-bar">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="Balmoral Swimmers home">
+                <img src="Balmoral_Swimmers_Logo.PNG" alt="Balmoral Swimmers" class="logo-image">
+                <span class="logo-text">Balmoral Swimmers</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-heading">
+            <!-- Carousel -->
+            <div class="hero-carousel" aria-roledescription="carousel" aria-label="Hero images">
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- Images will be loaded dynamically from ../hero-photos -->
+                    <div class="carousel-slide">
+                        <div class="carousel-image-container">
+                            <!-- Fallback: gradient background if no images -->
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Carousel Controls -->
+                <button class="carousel-control prev" aria-label="Previous image" id="prevSlide">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <button class="carousel-control next" aria-label="Next image" id="nextSlide">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+                
+                <!-- Carousel Indicators -->
+                <div class="carousel-indicators" role="tablist" aria-label="Image slides"></div>
+                
+                <!-- Pause/Play Button -->
+                <button class="carousel-pause" aria-label="Pause carousel" id="pauseCarousel">
+                    <svg class="pause-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <rect x="6" y="4" width="4" height="16"></rect>
+                        <rect x="14" y="4" width="4" height="16"></rect>
+                    </svg>
+                    <svg class="play-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="display: none;">
+                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Hero Content Overlay -->
+            <div class="container hero-container">
+                <h1 id="hero-heading" class="display-large">Join Our Ocean Swimming Community</h1>
+                <p class="headline-medium hero-subtitle">Connect with fellow swimmers at Balmoral Beach. All skill levels welcome.</p>
+                <a href="contact.html" class="button button-filled">Become a Member</a>
+            </div>
+        </section>
+
+        <!-- Introduction -->
+        <section class="section" aria-labelledby="welcome-heading">
+            <div class="container">
+                <div class="two-col-grid">
+                    <div class="content-block">
+                        <h2 id="welcome-heading" class="headline-large">Welcome to the Waters</h2>
+                        <p class="body-large">Balmoral Swimmers is a vibrant community united by our love for ocean swimming. Whether you're a seasoned swimmer or just getting your feet wet, you'll find your place in our welcoming waters.</p>
+                        <p class="body-large">Every week, we gather at Balmoral Beach to embrace the rhythm of the tides, challenge ourselves, and celebrate the simple joy of swimming together.</p>
+                    </div>
+                    <div class="stats-card card elevation-1">
+                        <div class="stat">
+                            <span class="stat-number display-medium">15</span>
+                            <span class="stat-label body-medium">Years Swimming</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number display-medium">52</span>
+                            <span class="stat-label body-medium">Swims Per Year</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="section section-surface-variant" aria-labelledby="features-heading">
+            <div class="container">
+                <h2 id="features-heading" class="headline-large section-heading">What We Offer</h2>
+                <ul class="features-grid">
+                    <li class="feature-card card elevation-1">
+                        <span class="feature-icon" aria-hidden="true">🌊</span>
+                        <h3 class="title-large">Regular Swims</h3>
+                        <p class="body-medium">Join us every Saturday and Wednesday morning for invigorating ocean swims at Balmoral Beach.</p>
+                    </li>
+                    <li class="feature-card card elevation-1">
+                        <span class="feature-icon" aria-hidden="true">👥</span>
+                        <h3 class="title-large">Supportive Community</h3>
+                        <p class="body-medium">Connect with fellow ocean enthusiasts who share your passion for swimming and the sea.</p>
+                    </li>
+                    <li class="feature-card card elevation-1">
+                        <span class="feature-icon" aria-hidden="true">🏊‍♀️</span>
+                        <h3 class="title-large">All Skill Levels</h3>
+                        <p class="body-medium">From beginners to experienced swimmers, everyone is welcome to join and improve together.</p>
+                    </li>
+                    <li class="feature-card card elevation-1">
+                        <span class="feature-icon" aria-hidden="true">🎯</span>
+                        <h3 class="title-large">Safety First</h3>
+                        <p class="body-medium">Experienced water safety officers ensure every swim is as safe as it is enjoyable.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="section cta-section" aria-labelledby="cta-heading">
+            <div class="container cta-container">
+                <h2 id="cta-heading" class="headline-large">Ready to Make a Splash?</h2>
+                <p class="body-large">Take the plunge and join our community of ocean swimmers today.</p>
+                <a href="contact.html" class="button button-tonal">Get In Touch</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <p class="title-medium">Balmoral Swimmers</p>
+                    <p class="body-small">Swimming together since 1911</p>
+                </div>
+                <nav aria-label="Footer navigation">
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p class="body-small">&copy; 2024 Balmoral Swimmers. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

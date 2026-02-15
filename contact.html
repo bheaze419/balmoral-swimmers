@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Balmoral Swimmers to join our ocean swimming community. Fill out our form and we'll get back to you within 24 hours.">
+    <title>Contact Us - Balmoral Swimmers</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="app-bar">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="Balmoral Swimmers home">
+                <img src="Balmoral_Swimmers_Logo.PNG" alt="Balmoral Swimmers" class="logo-image">
+                <span class="logo-text">Balmoral Swimmers</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Page Header -->
+        <section class="page-header" aria-labelledby="page-heading">
+            <div class="container">
+                <h1 id="page-heading" class="display-large">Get In Touch</h1>
+                <p class="headline-medium">Ready to join us? We'd love to hear from you</p>
+            </div>
+        </section>
+
+        <!-- Contact Content -->
+        <section class="section" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Info -->
+                    <div class="contact-info">
+                        <h2 id="contact-heading" class="headline-large">Let's Connect</h2>
+                        <p class="body-large">Whether you're interested in joining our swims, have questions about our community, or just want to say hello, we're here to help.</p>
+                        
+                        <div class="info-blocks">
+                            <div class="info-block">
+                                <h3 class="title-medium">Location</h3>
+                                <p class="body-medium">
+                                    Balmoral Beach<br>
+                                    Rocky Point Avenue<br>
+                                    Mosman NSW 2088
+                                </p>
+                            </div>
+                            <div class="info-block">
+                                <h3 class="title-medium">Swim Times</h3>
+                                <p class="body-medium">
+                                    Wednesday: 6:30 AM<br>
+                                    Saturday: 7:00 AM
+                                </p>
+                            </div>
+                            <div class="info-block">
+                                <h3 class="title-medium">What to Expect</h3>
+                                <p class="body-medium">Fill out the form and we'll get back to you within 24 hours with all the information you need to join your first swim.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container card elevation-1">
+                        <!-- Error Summary (hidden by default) -->
+                        <div id="error-summary" class="error-summary" role="alert" aria-live="polite" hidden>
+                            <h3 class="title-medium">Please fix the following errors:</h3>
+                            <ul id="error-list"></ul>
+                        </div>
+
+                        <form id="contactForm" class="contact-form" novalidate>
+                            <h2 class="headline-medium">Join Our Community</h2>
+                            <p class="body-medium form-subtitle">Tell us a bit about yourself and we'll be in touch soon</p>
+                            
+                            <div class="form-group">
+                                <label for="name" class="label-large">
+                                    Name <span aria-label="required">*</span>
+                                </label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name" 
+                                    required 
+                                    autocomplete="name"
+                                    aria-describedby="name-error"
+                                    class="text-input">
+                                <span id="name-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="label-large">
+                                    Email <span aria-label="required">*</span>
+                                </label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    required 
+                                    autocomplete="email"
+                                    aria-describedby="email-error"
+                                    class="text-input">
+                                <span id="email-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone" class="label-large">Phone</label>
+                                <input 
+                                    type="tel" 
+                                    id="phone" 
+                                    name="phone" 
+                                    autocomplete="tel"
+                                    aria-describedby="phone-helper"
+                                    class="text-input">
+                                <span id="phone-helper" class="helper-text body-small">Optional</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="experience" class="label-large">Swimming Experience</label>
+                                <select id="experience" name="experience" class="select-input">
+                                    <option value="">Select your level</option>
+                                    <option value="beginner">Beginner - New to ocean swimming</option>
+                                    <option value="intermediate">Intermediate - Some ocean experience</option>
+                                    <option value="advanced">Advanced - Experienced ocean swimmer</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="label-large">Message</label>
+                                <textarea 
+                                    id="message" 
+                                    name="message" 
+                                    rows="5" 
+                                    aria-describedby="message-helper"
+                                    class="textarea-input"></textarea>
+                                <span id="message-helper" class="helper-text body-small">Tell us why you'd like to join or any questions you have</span>
+                            </div>
+
+                            <button type="submit" class="button button-filled submit-button">Send Message</button>
+                            
+                            <div id="form-success" class="success-message" role="status" aria-live="polite" hidden>
+                                <p class="body-medium">Thank you for your message! We'll get back to you within 24 hours.</p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="section section-surface-variant" aria-labelledby="map-heading">
+            <div class="container">
+                <h2 id="map-heading" class="headline-large section-heading">Find Us at Balmoral Beach</h2>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3314.8501890866816!2d151.24626797658305!3d-33.82859947324894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b12ac5c8b3b3b3b%3A0x1234567890abcdef!2s2A%20The%20Esplanade%2C%20Mosman%20NSW%202088!5e0!3m2!1sen!2sau!4v1234567890"
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Map showing 2A The Esplanade, Mosman NSW 2088">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <p class="title-medium">Balmoral Swimmers</p>
+                    <p class="body-small">Swimming together since 1911</p>
+                </div>
+                <nav aria-label="Footer navigation">
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p class="body-small">&copy; 2024 Balmoral Swimmers. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# This is an example manifest.txt file
+# List your image filenames here, one per line
+# Lines starting with # are comments and will be ignored
+# 
+# Just list the filename with extension - no paths needed
+# Images will display in the order listed here
+#
+# Example with any filenames:
+# 7bc61e66-07af-8231-07bb-300d2398d3a1.jpg
+# IMG_5432.png
+# beach-sunrise.jpg
+# my-photo.webp
+#
+# Delete these comment lines and add your image filenames below:
